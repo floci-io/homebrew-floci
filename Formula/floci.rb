@@ -1,28 +1,28 @@
 class Floci < Formula
   desc "Official CLI for the Floci local AWS emulator"
   homepage "https://floci.io"
-  version "1.1.2"
+  version "1.1.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/floci-io/floci-cli/releases/download/1.1.2/floci-darwin-arm64"
-      sha256 "6d53685796b7f6d4c8b7624d4c2c25e8e861f57ca27655f6aed61ea69a449837"
+      url "https://github.com/floci-io/floci-cli/releases/download/1.1.3/floci-darwin-arm64"
+      sha256 "91b76198beaccce23599f380dff4d651924f78cf26fda8e8fd358f9479a14b7c"
     end
     on_intel do
-      url "https://github.com/floci-io/floci-cli/releases/download/1.1.2/floci-darwin-amd64"
-      sha256 "c71e59e3e2fed5225d372affc9408ee15ba5f7b50384c07a3d104b7d304de21a"
+      url "https://github.com/floci-io/floci-cli/releases/download/1.1.3/floci-darwin-amd64"
+      sha256 "aaf7bbe18d1b6d00c6d347e6b37e65322777c62e819f4c6e47bde65af008e1f0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/floci-io/floci-cli/releases/download/1.1.2/floci-linux-arm64"
-      sha256 "a55f48e4cbe9df8710ffd590f0f5dbb3fb9d4cceaa219ae8d7a2d99e96bb0467"
+      url "https://github.com/floci-io/floci-cli/releases/download/1.1.3/floci-linux-arm64"
+      sha256 "773ae0ed66aa53f7fc1807316b8f13ee31aa0c2264eaeef166ba9709effc06c9"
     end
     on_intel do
-      url "https://github.com/floci-io/floci-cli/releases/download/1.1.2/floci-linux-amd64"
-      sha256 "9bf6b640d6b7132cc6fb085e801d7b55ad8d06b24dd1c052ba688cdf4652d2cc"
+      url "https://github.com/floci-io/floci-cli/releases/download/1.1.3/floci-linux-amd64"
+      sha256 "27e5e96235e04393eef5f509cf36260f2c54a16b1e214bd1a1318e414d3af2c4"
     end
   end
 
